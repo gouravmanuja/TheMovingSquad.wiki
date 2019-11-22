@@ -1,0 +1,1 @@
+If you are planning to Hire reliable [House Movers Auckland](https://themovingsquad.co.nz/), then feel free to reach out The Moving Squad team.
